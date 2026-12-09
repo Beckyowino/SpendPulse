@@ -2323,4 +2323,4 @@ footer>span:first-child {
     .empty-state {
         font-size: 11px
     }
-}
+}@media(max-width:760px){.summary-card.budget-summary{grid-column:span 2;height:190px;padding:15px 16px}.budget-summary .card-top{gap:10px;flex-wrap:wrap}.budget-summary .card-top>span:first-child{font-size:13px}.budget-summary .soft-pill{flex:0 0 auto}.budget-summary .budget-amount{font-size:22px;margin:12px 0 9px}.budget-summary .budget-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px;margin-top:8px;line-height:1.4}.budget-summary .budget-foot>span:first-child{min-width:0}.budget-summary .days-left{text-align:right;white-space:normal}.budget-summary .budget-note{left:16px;right:16px;bottom:12px;padding-top:8px;font-size:11px;line-height:1.35}}
